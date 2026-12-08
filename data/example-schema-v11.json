@@ -1,0 +1,47 @@
+{
+  "schema_version": 11,
+  "exported_at": 1768435200000,
+  "daily_plans": [
+    {
+      "id": "example-plan-1",
+      "date": "2026-01-15",
+      "category": "Example",
+      "content": "Review the fictional milestone checklist",
+      "status": "todo",
+      "completion_note": "",
+      "day_completion": "open",
+      "project_id": "example-project-1",
+      "recurring_key": "",
+      "urgent": false,
+      "sort_order": 0,
+      "created_at": 1768435200000,
+      "updated_at": 1768435200000,
+      "sync_status": "local"
+    }
+  ],
+  "projects": [
+    {
+      "id": "example-project-1",
+      "name": "Fictional project",
+      "start_date": "2026-01-05",
+      "due_date": "2026-02-01",
+      "done_date": "",
+      "added_date": "2026-01-05",
+      "progress": 20,
+      "notes": "Synthetic example record for import format demonstration.",
+      "archived": false,
+      "created_at": 1768003200000,
+      "updated_at": 1768003200000,
+      "sync_status": "local"
+    }
+  ],
+  "tasks": [],
+  "recurring": [],
+  "templates": [],
+  "template_groups": [],
+  "done_today": [],
+  "project_status_events": [],
+  "expenses": [],
+  "learning_items": [],
+  "misc": []
+}

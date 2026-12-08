@@ -25,6 +25,9 @@
 !scripts/
 !scripts/build.mjs
 !scripts/dev.mjs
+!data/
+!data/README.md
+!data/example-schema-v11.json
 !workbuddy.local.example.json
 workbuddy.local.json
 .env

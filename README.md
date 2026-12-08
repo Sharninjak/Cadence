@@ -1,6 +1,6 @@
 # Cadence
 
-Cadence is a browser based planner for daily plans, completed work, notes, and project progress. This public source export contains application code only; it includes no user records, fixtures, screenshots, or account bindings.
+Cadence is a browser based planner for daily plans, completed work, notes, and project progress. This public source export contains the application code and one fabricated schema-v11 import example. The example uses synthetic IDs, dates, and text; it contains no user records or workspace bindings.
 
 ## Local development
 
@@ -32,6 +32,6 @@ The source retains a generic WorkBuddy database adapter. It has no account or da
 
 `workbuddy.local.json` and all `dist/` outputs are ignored. Do not commit them: they may contain private workspace identifiers. The cloud build embeds those IDs in a local candidate; review platform requirements and test only with your own workspace before deployment. Schema compatibility is checked by the adapter at runtime through the WorkBuddy SDK.
 
-## Scope
+## Public contents
 
-This export includes the app shell, source modules, generic build/dev scripts, and a placeholder configuration example. It excludes user data, exports, reports, cloud diagnostics, screenshots, tests, and historical project notes.
+The repository allowlist contains the app shell, source modules, generic build/dev scripts, placeholder cloud configuration, and `data/example-schema-v11.json`. It excludes workspace configuration, exports, logs, screenshots, diagnostics, tests, and project history. Unlisted paths remain ignored by default.
