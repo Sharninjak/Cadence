@@ -1,0 +1,19 @@
+/* Daily plan titles only: overdue plans retain readable red text while pulsing slowly. */
+#planList .plan-content[data-stagnation-overdue="true"] {
+  color: #991b1b;
+  font-weight: 700;
+  animation: cadence-stagnation-pulse 2s ease-in-out infinite;
+}
+
+@keyframes cadence-stagnation-pulse {
+  0%, 100% { color: #991b1b; }
+  50% { color: #c53030; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #planList .plan-content[data-stagnation-overdue="true"] {
+    animation: none;
+    color: #991b1b;
+    font-weight: 700;
+  }
+}

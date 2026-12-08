@@ -1,0 +1,13 @@
+{
+  "name": "Cadence 记录台",
+  "short_name": "Cadence",
+  "description": "多端记录台：每日计划 / 项目甘特 / 每日杂记 / 统计",
+  "start_url": "index.html",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#0A0520",
+  "theme_color": "#0A0520",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

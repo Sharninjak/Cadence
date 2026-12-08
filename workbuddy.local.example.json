@@ -1,0 +1,15 @@
+{
+  "databaseIds": {
+    "daily_plans": "REPLACE_WITH_YOUR_DATABASE_ID",
+    "projects": "REPLACE_WITH_YOUR_DATABASE_ID",
+    "tasks": "REPLACE_WITH_YOUR_DATABASE_ID",
+    "recurring": "REPLACE_WITH_YOUR_DATABASE_ID",
+    "templates": "REPLACE_WITH_YOUR_DATABASE_ID",
+    "template_groups": "REPLACE_WITH_YOUR_DATABASE_ID",
+    "done_today": "REPLACE_WITH_YOUR_DATABASE_ID",
+    "daily_misc": "REPLACE_WITH_YOUR_DATABASE_ID",
+    "project_status_events": "REPLACE_WITH_YOUR_DATABASE_ID",
+    "expenses": "REPLACE_WITH_YOUR_DATABASE_ID",
+    "learning_items": "REPLACE_WITH_YOUR_DATABASE_ID"
+  }
+}
