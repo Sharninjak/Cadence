@@ -1,8 +1,52 @@
 {
   "schema_version": 11,
-  "daily_plans": [{"id": "example-plan-2", "date": "2026-04-02", "category": "Example", "content": "Review the fictional checklist", "status": "todo", "completion_note": "", "day_completion": "open", "project_id": "example-project-2", "recurring_key": "", "urgent": false, "sort_order": 0, "created_at": 1775088000000, "updated_at": 1775088000000}],
-  "projects": [{"id": "example-project-2", "name": "Example garden", "start_date": "2026-04-01", "due_date": "2026-04-30", "done_date": "", "added_date": "2026-04-01", "progress": 10, "notes": "Synthetic normalized example.", "archived": false, "created_at": 1775001600000, "updated_at": 1775001600000}],
+  "daily_plans": [
+    {
+      "id": "example-plan-2",
+      "date": "2042-04-17",
+      "category": "Example",
+      "content": "Review the fictional checklist",
+      "status": "todo",
+      "completion_note": "",
+      "day_completion": "open",
+      "project_id": "example-project-2",
+      "recurring_key": "",
+      "urgent": false,
+      "sort_order": 0,
+      "created_at": 2281348800000,
+      "updated_at": 2281348800000
+    }
+  ],
+  "projects": [
+    {
+      "id": "example-project-2",
+      "name": "Example garden",
+      "start_date": "2042-04-01",
+      "due_date": "2042-04-30",
+      "done_date": "",
+      "added_date": "2042-04-01",
+      "progress": 10,
+      "notes": "Synthetic normalized example.",
+      "archived": false,
+      "created_at": 2279966400000,
+      "updated_at": 2281348800000
+    }
+  ],
   "done_today": [],
-  "misc": [{"date": "2026-04-02", "md": "A fabricated note for the example.", "attachments": [], "created_at": 1775088000000, "updated_at": 1775088000000}],
-  "tasks": [], "recurring": [], "templates": [], "template_groups": [], "project_status_events": [], "expenses": [], "learning_items": []
+  "misc": [
+    {
+      "date": "2042-04-17",
+      "md": "A fabricated note for the example.",
+      "attachments": [],
+      "created_at": 2281348800000,
+      "updated_at": 2281348800000
+    }
+  ],
+  "tasks": [],
+  "recurring": [],
+  "templates": [],
+  "template_groups": [],
+  "project_status_events": [],
+  "expenses": [],
+  "learning_items": []
 }

@@ -1,16 +1,82 @@
 {
-  "source": {"path": "fictional-planner.xlsx", "formula_mode": "values", "hyperlinks": false, "importable": false},
-  "sheet_counts": [{"name": "Daily", "nonempty_cells": 4}, {"name": "Projects", "nonempty_cells": 3}],
-  "calendar_header_range": {"earliest": "2026-04-01", "latest": "2026-04-02", "unique_dates": 2},
-  "calendar_sheets": [{"sheet": "Daily", "date_headers": ["2026-04-01", "2026-04-02"]}],
-  "project_candidates": [{"id": "example-project-1", "name": "Example garden", "start_date": "2026-04-01", "done_date": "", "due_date": "2026-04-30", "source_ref": "Projects!A2", "decision_status": "accepted"}],
+  "source": {
+    "path": "fictional-planner.xlsx",
+    "formula_mode": "values",
+    "hyperlinks": false,
+    "importable": false
+  },
+  "sheet_counts": [
+    {
+      "name": "Daily",
+      "nonempty_cells": 4
+    },
+    {
+      "name": "Projects",
+      "nonempty_cells": 3
+    }
+  ],
+  "calendar_header_range": {
+    "earliest": "2042-04-10",
+    "latest": "2042-04-11",
+    "unique_dates": 2
+  },
+  "calendar_sheets": [
+    {
+      "sheet": "Daily",
+      "date_headers": [
+        "2042-04-10",
+        "2042-04-11"
+      ]
+    }
+  ],
+  "project_candidates": [
+    {
+      "id": "example-project-1",
+      "name": "Example garden",
+      "start_date": "2042-04-01",
+      "done_date": "",
+      "due_date": "2042-04-30",
+      "source_ref": "Projects!A2",
+      "decision_status": "accepted"
+    }
+  ],
   "repeated_project_names_merged": [],
   "project_date_conflicts": [],
   "ignored_project_metadata": [],
   "unresolved": [],
-  "candidate_records_not_final": {"daily_plans": [], "done_today": [], "misc": [], "projects_unique_only": []},
-  "deduplicated_sources": {"daily_plans": ["Daily!B2"], "done_today": [], "misc": []},
-  "final_record_counts": {"daily_plans": 1, "projects": 1, "done_today": 0, "misc": 0},
-  "inspection_counts": {"formulas_by_sheet": {}, "rich_text_cells_by_sheet": {}, "hyperlink_cells_by_sheet": {}},
-  "cells": [{"sheet": "Daily", "coordinate": "B2", "row": 2, "column": 2, "raw_value_type": "string", "cell_data_type": "s", "raw_value": "Review example checklist"}]
+  "candidate_records_not_final": {
+    "daily_plans": [],
+    "done_today": [],
+    "misc": [],
+    "projects_unique_only": []
+  },
+  "deduplicated_sources": {
+    "daily_plans": [
+      "Daily!B2"
+    ],
+    "done_today": [],
+    "misc": []
+  },
+  "final_record_counts": {
+    "daily_plans": 1,
+    "projects": 1,
+    "done_today": 0,
+    "misc": 0
+  },
+  "inspection_counts": {
+    "formulas_by_sheet": {},
+    "rich_text_cells_by_sheet": {},
+    "hyperlink_cells_by_sheet": {}
+  },
+  "cells": [
+    {
+      "sheet": "Daily",
+      "coordinate": "B2",
+      "row": 2,
+      "column": 2,
+      "raw_value_type": "string",
+      "cell_data_type": "s",
+      "raw_value": "Review example checklist"
+    }
+  ]
 }

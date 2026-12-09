@@ -1,7 +1,28 @@
 {
   "schema_version": 3,
-  "daily_plans": [{"id": "example-legacy-plan-1", "date": "2026-03-18", "content": "Check a fictional draft", "status": "todo", "created_at": 1773792000000, "updated_at": 1773792000000}],
-  "projects": [{"id": "example-legacy-project-1", "name": "Example archive", "start_date": "2026-03-01", "due_date": "2026-03-31", "done_date": "", "progress": 0, "notes": "Synthetic older-format example.", "created_at": 1772323200000, "updated_at": 1772323200000}],
+  "daily_plans": [
+    {
+      "id": "example-legacy-plan-1",
+      "date": "2042-04-17",
+      "content": "Check a fictional draft",
+      "status": "todo",
+      "created_at": 2281348800000,
+      "updated_at": 2281348800000
+    }
+  ],
+  "projects": [
+    {
+      "id": "example-legacy-project-1",
+      "name": "Example archive",
+      "start_date": "2042-04-01",
+      "due_date": "2042-04-30",
+      "done_date": "",
+      "progress": 0,
+      "notes": "Synthetic older-format example.",
+      "created_at": 2279966400000,
+      "updated_at": 2281348800000
+    }
+  ],
   "done_today": [],
   "misc": []
 }
