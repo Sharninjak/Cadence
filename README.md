@@ -1,5 +1,7 @@
 # Cadence
 
+[Changelog](CHANGELOG.md)
+
 Cadence is a browser based planner for daily plans, completed work, notes, and project progress. This public source export contains the application code and independent synthetic examples for table rows, schema shapes, import conversion, validation, and a full schema-v11 backup. The examples use fabricated identifiers, dates, and text; they contain no user records or workspace bindings.
 
 ## Local development

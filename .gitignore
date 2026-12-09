@@ -1,6 +1,7 @@
 *
 !.gitignore
 !README.md
+!CHANGELOG.md
 !index.html
 !icon.svg
 !manifest.json

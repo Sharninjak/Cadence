@@ -641,13 +641,13 @@ body[data-list-scroll-mode="inner"] .daily-panel #learningList{max-height:min(56
 .misc-annotation-controls{display:flex;justify-content:flex-end;gap:6px;margin:0 0 7px}
 .misc-annotation-controls button{min-height:30px}
 .misc-source-shell{position:relative;width:100%}
-.misc-source-decoration{position:absolute;inset:0;z-index:1;overflow:hidden;box-sizing:border-box;border:0 solid transparent;white-space:pre-wrap;overflow-wrap:break-word;color:var(--text-1);pointer-events:none}
+.misc-source-decoration{position:absolute;inset:0;z-index:1;overflow:hidden;box-sizing:border-box;border:0 solid transparent;white-space:pre-wrap;overflow-wrap:break-word;color:transparent;pointer-events:none}
 .misc-source-decoration.ends-with-newline::after{content:" ";color:transparent}
 .misc-source-decoration .misc-annotated-range{text-decoration-line:underline;text-decoration-color:var(--warning);text-decoration-thickness:2px;text-underline-offset:3px}
 .misc-annotated-preview{ text-decoration-line:underline;text-decoration-color:var(--warning);text-decoration-thickness:2px;text-underline-offset:3px;cursor:pointer }
 .misc-annotation-status{min-height:0;color:var(--warning);font-size:var(--type-meta)}
-.misc-source-shell textarea{position:relative;z-index:2;background:transparent;color:transparent;caret-color:var(--text-1);resize:vertical}
-.misc-source-shell textarea::selection{color:transparent;background:color-mix(in srgb,var(--accent) 30%,transparent)}
+.misc-source-shell textarea{position:relative;z-index:2;background:transparent;color:var(--text-1);caret-color:var(--text-1);resize:vertical}
+.misc-source-shell textarea::selection{color:var(--text-1);background:color-mix(in srgb,var(--accent) 30%,transparent)}
 .misc-source-shell.is-reading textarea{display:none}
 .misc-selection-pencil{position:absolute;z-index:4;right:8px;width:30px;min-width:30px;height:30px;min-height:30px;padding:5px;border:1px solid var(--line);border-radius:4px;background:var(--surface);color:var(--text-1)}
 .misc-selection-pencil{background:var(--surface-2);color:var(--accent)}
