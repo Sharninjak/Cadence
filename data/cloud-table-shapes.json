@@ -1,0 +1,16 @@
+{
+  "format": "synthetic-schema-example",
+  "databases": {
+    "daily_plans": {"id": "", "date": "date", "category": "text", "content": "text", "status": "select", "completion_note": "text", "day_completion": "text", "project_id": "text", "recurring_key": "text", "urgent": "checkbox", "sort_order": "number", "created_at": "number", "updated_at": "number", "sync_status": "select"},
+    "projects": {"id": "", "name": "text", "start_date": "date", "due_date": "date", "done_date": "date", "added_date": "date", "progress": "number", "notes": "text", "archived": "checkbox", "created_at": "number", "updated_at": "number", "sync_status": "select"},
+    "tasks": {"id": "", "project_id": "text", "title": "text", "start_date": "date", "due_date": "date", "done_date": "date", "progress": "number", "notes": "text", "order": "number", "created_at": "number", "updated_at": "number", "sync_status": "select"},
+    "recurring": {"id": "", "freq": "select", "interval": "number", "days": "text", "dom": "number", "category": "text", "content": "text", "status": "select", "project_id": "text", "anchor_date": "date", "enabled": "checkbox", "urgent": "checkbox", "created_at": "number", "updated_at": "number", "sync_status": "select"},
+    "templates": {"id": "", "group_id": "text", "category": "text", "content": "text", "project_id": "text", "order": "number", "sort_order": "number", "urgent": "checkbox", "created_at": "number", "updated_at": "number", "sync_status": "select"},
+    "template_groups": {"id": "", "name": "text", "order": "number", "created_at": "number", "updated_at": "number", "sync_status": "select"},
+    "done_today": {"id": "", "date": "date", "content": "text", "plan_id": "text", "plan_title": "text", "category": "text", "project_id": "text", "sort_order": "number", "created_at": "number", "updated_at": "number", "sync_status": "select"},
+    "daily_misc": {"id": "", "date": "date", "md": "text", "attachments": "attachment", "annotations_json": "text", "created_at": "number", "updated_at": "number", "sync_status": "select"},
+    "project_status_events": {"id": "", "project_id": "text", "effective_date": "date", "status": "select", "source": "text", "source_plan_id": "text", "created_at": "number", "updated_at": "number", "sync_status": "select"},
+    "expenses": {"id": "", "date": "date", "content": "text", "amount_minor": "number", "currency": "text", "payment_method": "text", "notes": "text", "refund_of": "text", "source_refs": "text", "created_at": "number", "updated_at": "number", "sync_status": "select"},
+    "learning_items": {"id": "", "title": "text", "added_date": "date", "completed_date": "date", "notes": "text", "url": "text", "created_at": "number", "updated_at": "number", "sync_status": "select"}
+  }
+}

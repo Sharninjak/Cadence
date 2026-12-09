@@ -1,0 +1,2 @@
+name,start_date,due_date,done_date,progress,notes,created_at,updated_at,sync_status
+Example garden,2026-04-01,2026-04-30,,25,"Synthetic project row",1775001600000,1775001600000,local

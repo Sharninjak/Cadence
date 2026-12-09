@@ -1,0 +1,7 @@
+{
+  "schema_version": 3,
+  "daily_plans": [{"id": "example-legacy-plan-1", "date": "2026-03-18", "content": "Check a fictional draft", "status": "todo", "created_at": 1773792000000, "updated_at": 1773792000000}],
+  "projects": [{"id": "example-legacy-project-1", "name": "Example archive", "start_date": "2026-03-01", "due_date": "2026-03-31", "done_date": "", "progress": 0, "notes": "Synthetic older-format example.", "created_at": 1772323200000, "updated_at": 1772323200000}],
+  "done_today": [],
+  "misc": []
+}

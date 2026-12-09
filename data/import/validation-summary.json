@@ -1,0 +1,18 @@
+{
+  "status": "example",
+  "result": "synthetic-only",
+  "validator": "format-example",
+  "input_schema_version": 11,
+  "record_counts": {"daily_plans": 1, "projects": 1, "done_today": 0, "misc": 1},
+  "total": 3,
+  "pending_item_count": 0,
+  "browser": "not-applicable",
+  "loaded_scripts": [],
+  "id_unique_within_tables": true,
+  "plan_status_values": ["todo"],
+  "exact_project_links": true,
+  "importData_calls": 0,
+  "indexedDB_open_calls": 0,
+  "remote_calls": 0,
+  "limitations": ["Illustrative structure only; no browser, local database, or cloud import was run."]
+}

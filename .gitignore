@@ -28,6 +28,16 @@
 !data/
 !data/README.md
 !data/example-schema-v11.json
+!data/project-table.csv
+!data/daily-plan-table.csv
+!data/field-guide.md
+!data/cloud-table-shapes.json
+!data/import/
+!data/import/source-inspection.json
+!data/import/normalized-backup.json
+!data/import/legacy-backup.json
+!data/import/conversion-mapping.md
+!data/import/validation-summary.json
 !workbuddy.local.example.json
 workbuddy.local.json
 .env
@@ -37,3 +47,5 @@ workbuddy.local.json
 *.jsonl
 *.db
 *.sqlite*
+!data/project-table.csv
+!data/daily-plan-table.csv

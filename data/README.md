@@ -1,6 +1,8 @@
-# Example import
+# Synthetic data examples
 
-`example-schema-v11.json` is a fabricated Cadence backup example using `schema_version` 11. It contains one fictional project and one linked daily plan; every other supported table is an empty array. IDs, names, dates, notes, and timestamps are synthetic and do not come from a user export or workspace.
+All files in this directory are independently fabricated. `field-guide.md` maps canonical data categories to each example without exposing private artifact names. CSV files illustrate table rows; `cloud-table-shapes.json` illustrates remote schema field types without workspace bindings. The `import/` directory contains distinct source-inspection, normalized-backup, legacy-backup, mapping, and validation examples. None is copied from a personal export, and no sample identifier is a WorkBuddy node or database ID.
+
+`example-schema-v11.json` is a complete, importable Cadence backup example using `schema_version` 11. It contains one fictional project and one linked daily plan; every other supported table is an empty array.
 
 ## Import
 
@@ -10,4 +12,4 @@
 
 Import runs locally and merges by record ID. Existing records with the same ID and an equal or newer timestamp are skipped. The app offers to download a pre-import backup before writing.
 
-The example intentionally contains no attachments, account identifiers, cloud database IDs, or real records. It is format guidance, not a restore file for a personal workspace.
+The schema-v11 example contains no attachments, account identifiers, cloud database IDs, or real records. It is format guidance, not a restore file for a personal workspace. The other files illustrate distinct source and reporting formats and are not full backup imports.
